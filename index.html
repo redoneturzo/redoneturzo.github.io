@@ -31,8 +31,8 @@
   .social a:hover{background:var(--accent);text-decoration:none;}
   .social svg{width:17px;height:17px;fill:#fff;}
   .cv-line{display:flex;align-items:center;gap:10px;color:var(--sub);font-size:.95rem;}
-  .cv-btn{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-  .cv-btn:hover{background:var(--accent);}
+  .cv-btn{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s;}
+  .cv-btn:hover{background:var(--accent);text-decoration:none;}
   .cv-btn svg{width:16px;height:16px;}
 
   h1.headline{font-size:2.5rem;margin:10px 0 20px;}
@@ -99,33 +99,13 @@
 
   footer{padding:28px 0;text-align:center;color:var(--sub);font-size:.85rem;border-top:1px solid var(--line);}
 
-  /* cv modal */
-  .cv-overlay{display:none;position:fixed;inset:0;background:rgba(20,20,20,.6);z-index:200;align-items:flex-start;justify-content:center;padding:40px 16px;overflow-y:auto;}
-  .cv-overlay.open{display:flex;}
-  .cv-modal{background:#fff;max-width:720px;width:100%;border-radius:8px;padding:0 0 30px;}
-  .cv-bar{display:flex;justify-content:flex-end;gap:8px;padding:14px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;}
-  .cv-bar button{font-size:.8rem;padding:6px 14px;border-radius:6px;border:1px solid var(--line);background:var(--paper);cursor:pointer;}
-  .cv-bar .primary{background:var(--ink);color:#fff;border-color:var(--ink);}
-  .cv-body{padding:28px 34px;}
-  .cv-body h3{font-family:'Newsreader',serif;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:6px;margin:22px 0 10px;}
-  .cv-body h3:first-child{margin-top:0;}
-  .cv-body p, .cv-body li{font-size:.87rem;color:#333;}
-  .cv-entry{margin-bottom:10px;}
-  .cv-entry b{font-size:.9rem;}
-
   @media(max-width:640px){
     .about-row{grid-template-columns:1fr;text-align:center;}
+    .cv-line{justify-content:center;}
     h1.headline{font-size:1.9rem;}
     .upd-pc{display:none;}
     .upd-m{display:block;margin-bottom:14px;}
     .row-item{flex-direction:column;}
-  }
-  @media print{
-    body *{visibility:hidden;}
-    .cv-modal,.cv-modal *{visibility:visible;}
-    .cv-modal{position:absolute;left:0;top:0;width:100%;}
-    .cv-bar{display:none;}
-    .cv-overlay{position:static;background:none;padding:0;}
   }
 </style>
 </head>
@@ -133,7 +113,7 @@
 
 <div class="wrap">
   <header>
-    <p class="upd upd-m">Last updated: 30 November 2026</p>
+    <p class="upd upd-m">Last updated: 03 December 2026</p>
     <div class="about-row">
       <div class="avatar-col">
         <img src="turzoo.png" alt="Md. Redone Prodhan Turzo" class="avatar"/>
@@ -158,19 +138,19 @@
         </div>
         <div class="cv-line">
           Explore my CV here:
-          <button class="cv-btn" onclick="openCV()" aria-label="Download CV">
+          <a class="cv-btn" href="certificates/Explore-My-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open CV PDF">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
-          </button>
+          </a>
         </div>
       </div>
 
       <div>
-        <p class="upd upd-pc" style="margin-top:10px;">Last updated: 30 November 2026</p>
+        <p class="upd upd-pc" style="margin-top:10px;">Last updated: 03 December 2026</p>
         <h1 class="headline" style="margin-top:0;">About me</h1>
         <div class="about-text">
-          <p>I'm <b>Md. Redone Prodhan Turzo</b>, a Software Engineering undergraduate at Green University of Bangladesh. I enjoy solving problems and building useful software. I like combining logical thinking with creativity to develop effective and innovative solutions.</p>
-          <p>My goal is not just to get a job—I want to build solutions that make a real difference. I enjoy exploring new ideas, creating products, and solving real-world problems, which is why I am interested in entrepreneurship.</p>
-          <p>Besides programming, I enjoy teaching and have a strong interest in research. I like exploring new technologies, learning through research, sharing knowledge, and helping students grow. I believe that learning, researching, building, and teaching are the key activities that keep me motivated every day.</p>
+          <p>I'm <b>Md. Redone Prodhan Turzo</b>, an undergraduate student in Software Engineering at the Green University of Bangladesh, driven by a passion for creating practical, reliable, and secure software. My academic journey has given me a solid foundation in computer science principles, allowing me to approach complex problems with clean, structured solutions.</p>
+          <p>Beyond general software development, I have a strong interest in network engineering and cybersecurity. I believe that great applications must be resilient by design, so I focus on understanding how systems communicate and how to protect them from vulnerabilities from the ground up.</p>
+          <p>Currently, I am continuously expanding my technical skill set through hands-on projects and active learning.</p>
         </div>
       </div>
     </div>
@@ -275,6 +255,8 @@
         </div>
         <a class="row-side" href="certificates/certificate-ai-workflows-agents.pdf" target="_blank" rel="noopener">PDF →</a>
       </div>
+    </div>
+  </section>
 
   <section id="publications">
     <h2>Publications</h2>
@@ -290,63 +272,7 @@
   <footer>© 2026 Md. Redone Prodhan Turzo — Green University of Bangladesh</footer>
 </div>
 
-<!-- CV MODAL
-<div class="cv-overlay" id="cvOverlay" onclick="if(event.target===this) closeCV()">
-  <div class="cv-modal">
-    <div class="cv-bar">
-      <button class="primary" onclick="window.print()">Download / Print</button>
-      <button onclick="closeCV()">Close</button>
-    </div>
-    <div class="cv-body">
-      <div style="text-align:center;border-bottom:2px solid #222;padding-bottom:14px;margin-bottom:10px;">
-        <div style="font-family:'Newsreader',serif;font-size:1.6rem;font-weight:600;">Md. Redone Prodhan Turzo</div>
-        <div style="color:#555;font-size:.9rem;">Software Engineering Undergraduate</div>
-        <div style="font-size:.8rem;color:#444;margin-top:6px;">Chasara, Narayanganj · redoneturzo.swe@gmail.com</div>
-        <div style="font-size:.8rem;color:#444;">github.com/redoneturzo</div>
-      </div>
-
-      <h3>Career Objective</h3>
-      <p>Motivated Software Engineering undergraduate with a strong passion for software development, problem-solving and innovative technology. Skilled in combining analytical thinking with creative design to build efficient, user-friendly applications.</p>
-
-      <h3>Education</h3>
-      <div class="cv-entry"><b>BSc in Software Engineering</b> — Green University of Bangladesh · ongoing</div>
-      <div class="cv-entry"><b>HSC</b> — Science group · 2025 · Result 4.17/5.00</div>
-      <div class="cv-entry"><b>SSC</b> — Science group · 2023 · Result 5.00/5.00</div>
-
-      <h3>Professional Experience</h3>
-      <div class="cv-entry"><b>Assistant Teacher of ICT</b> — Inventors Academy · Present</div>
-
-      <h3>Technical Skills</h3>
-      <p>C · HTML5 · CSS3 · Javascript · React · Next.js · Git · GitHub · VS Code · Codeblocks</p>
-
-      <h3>Projects</h3>
-      <p><b>Edtech web application:</b> Create an inclusive platform that makes quality education more accessible to students across the country.</p>
-      <p><b>Admission Eligibility Checker:</b> A tool for students to check their admission eligibility by entering their SSC and HSC GPA.</p>
-      <p><b>Project on C Language:</b> Applied fundamental programming concepts — variables, loops, functions, arrays and file handling.</p>
-      <p><b>Project on Data Structure:</b> Implemented arrays, linked lists, stacks and queues to organize and process data efficiently.</p>
-
-      <h3>Research Interest</h3>
-      <p>Software Development · Artificial Intelligence</p>
-
-      <h3>Membership</h3>
-      <p>Member — Green University Research and Publication Community (GURPC)</p>
-      <p>Community ID: GURPC-S26-0051</p>
-
-      <h3>Languages</h3>
-      <p>Bangla — Native &nbsp;|&nbsp; English — Fluent</p>
-
-      <h3>Reference</h3>
-      <p><b>Dr. Md. Mostafijur Rahman</b> — Chairperson, Dept. of Software Engineering, Green University of Bangladesh · chairman@swe.green.edu.bd</p>
-      <p><b>Mr. K.M. Tahlil Mahfuz Faruk</b> — Lecturer, Dept. of Software Engineering, Green University of Bangladesh · tahlil@swe.green.edu.bd</p>
-    </div>
-  </div>
-</div>-->
-
 <script>
-  function openCV(){document.getElementById('cvOverlay').classList.add('open');document.body.style.overflow='hidden';}
-  function closeCV(){document.getElementById('cvOverlay').classList.remove('open');document.body.style.overflow='';}
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCV();});
-
   function filterPubs(btn){
     document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
     btn.classList.add('active');
