@@ -1,305 +1,312 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Md. Redone Prodhan Turzo</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<style>
-  :root{
-    --bg:#ffffff; --ink:#1c1c1c; --sub:#6b7280; --line:#e4e2dc;
-    --accent:#2c5f8a; --accent-soft:#eef3f7; --paper:#faf9f6;
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{font-family:'Newsreader',serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;}
-  a{color:var(--accent);text-decoration:none;}
-  a:hover{text-decoration:underline;}
-  .wrap{max-width:900px;margin:0 auto;padding:0 24px;}
-  h1,h2{font-family:'Newsreader',serif;font-weight:600;}
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Md. Redone Prodhan Turzo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --ink:#1c1c1c;
+      --sub:#6b7280;
+      --line:#e4e2dc;
+      --accent:#2c5f8a;
+      --accent-soft:#eef3f7;
+      --paper:#faf9f6;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Newsreader',serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px;}
+    a{color:var(--accent);text-decoration:none;}
+    a:hover{text-decoration:underline;}
+    .wrap{max-width:900px;margin:0 auto;padding:0 24px;}
+    h1,h2{font-family:'Newsreader',serif;font-weight:600;}
 
-  /* header / about */
-  header{padding:60px 0 40px;}
-  .about-row{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start;}
-  .avatar-col{display:flex;flex-direction:column;align-items:center;text-align:center;}
-  .avatar{width:230px;height:230px;border-radius:50%;object-fit:cover;object-position:center 20%;border:4px solid #eeeeee;display:block;}
-  .name{font-size:1.4rem;line-height:1.3;margin:16px 0 2px;max-width:260px;}
-  .role{color:var(--sub);font-size:.98rem;margin-bottom:16px;}
-  .social{display:flex;gap:10px;margin-bottom:18px;justify-content:center;}
-  .social a{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s;}
-  .social a:hover{background:var(--accent);text-decoration:none;}
-  .social svg{width:17px;height:17px;fill:#fff;}
-  .cv-line{display:flex;align-items:center;gap:10px;color:var(--sub);font-size:.95rem;}
-  .cv-btn{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s;}
-  .cv-btn:hover{background:var(--accent);text-decoration:none;}
-  .cv-btn svg{width:16px;height:16px;}
+    /* header / about */
+    header{padding:60px 0 40px;}
+    .about-row{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start;}
+    .avatar-col{display:flex;flex-direction:column;align-items:center;text-align:center;}
+    .avatar{width:230px;height:230px;border-radius:50%;object-fit:cover;object-position:center 20%;border:4px solid #eeeeee;display:block;}
+    .name{font-size:1.4rem;line-height:1.3;margin:16px 0 2px;max-width:260px;}
+    .role{color:var(--sub);font-size:.98rem;margin-bottom:16px;}
+    .social{display:flex;gap:10px;margin-bottom:18px;justify-content:center;}
+    .social a{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;transition:background .2s;}
+    .social a:hover{background:var(--accent);text-decoration:none;}
+    .social svg{width:17px;height:17px;fill:#fff;}
+    .cv-line{display:flex;align-items:center;gap:10px;color:var(--sub);font-size:.95rem;}
+    .cv-btn{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s;}
+    .cv-btn:hover{background:var(--accent);text-decoration:none;}
+    .cv-btn svg{width:16px;height:16px;}
+    h1.headline{font-size:2.5rem;margin:10px 0 20px;}
+    .about-text p{margin-bottom:16px;color:#333;font-size:1.05rem;}
+    .upd{text-align:right;font-size:.85rem;color:#6b7280;font-style:italic;}
+    .upd-m{display:none;}
 
-  h1.headline{font-size:2.5rem;margin:10px 0 20px;}
-  .about-text p{margin-bottom:16px;color:#333;font-size:1.05rem;}
-  .upd{text-align:right;font-size:.85rem;color:#6b7280;font-style:italic;}
-  .upd-m{display:none;}
+    /* section commons */
+    section{padding:48px 0;border-top:1px solid var(--line);}
+    section h2{font-size:1.8rem;margin-bottom:22px;}
 
-  /* section commons */
-  section{padding:48px 0;border-top:1px solid var(--line);}
-  section h2{font-size:1.8rem;margin-bottom:22px;}
+    /* filter tabs (publications) */
+    .tabs{display:flex;gap:10px;margin:-6px 0 26px;flex-wrap:wrap;}
+    .tab-btn{border:none;border-radius:6px;padding:8px 18px;font-size:.9rem;font-family:'Inter',sans-serif;font-weight:500;cursor:pointer;background:var(--paper);color:var(--sub);}
+    .tab-btn.active{background:var(--ink);color:#fff;}
 
-  /* filter tabs (publications) */
-  .tabs{display:flex;gap:10px;margin:-6px 0 26px;flex-wrap:wrap;}
-  .tab-btn{border:none;border-radius:6px;padding:8px 18px;font-size:.9rem;font-family:'Inter',sans-serif;font-weight:500;cursor:pointer;background:var(--paper);color:var(--sub);}
-  .tab-btn.active{background:var(--ink);color:#fff;}
+    /* timeline */
+    .tl{position:relative;padding-left:36px;}
+    .tl::before{content:'';position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);}
+    .tl-item{position:relative;margin-bottom:28px;}
+    .tl-item:last-child{margin-bottom:0;}
+    .tl-item::before{content:'';position:absolute;left:-31px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--paper);}
+    .tl-date{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--accent);margin-bottom:4px;}
+    .tl-title{font-weight:600;font-size:1.1rem;}
+    .tl-sub{color:var(--sub);font-size:.95rem;margin-top:2px;}
+    .tl-desc{color:#444;font-size:.95rem;margin-top:6px;max-width:600px;}
 
-  /* timeline */
-  .tl{position:relative;padding-left:36px;}
-  .tl::before{content:'';position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);}
-  .tl-item{position:relative;margin-bottom:28px;}
-  .tl-item:last-child{margin-bottom:0;}
-  .tl-item::before{content:'';position:absolute;left:-31px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--paper);}
-  .tl-date{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--accent);margin-bottom:4px;}
-  .tl-title{font-weight:600;font-size:1.1rem;}
-  .tl-sub{color:var(--sub);font-size:.95rem;margin-top:2px;}
-  .tl-desc{color:#444;font-size:.95rem;margin-top:6px;max-width:600px;}
+    /* skills / lists */
+    .tag-group{margin-bottom:18px;}
+    .tag-group:last-child{margin-bottom:0;}
+    .tag-label{font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--sub);text-transform:uppercase;letter-spacing:.05em;margin-bottom:9px;}
+    .tags{display:flex;flex-wrap:wrap;gap:9px;}
+    .tag{background:var(--accent-soft);border:1px solid var(--line);color:var(--accent);font-size:.85rem;padding:6px 14px;border-radius:20px;}
 
-  /* skills / lists */
-  .tag-group{margin-bottom:18px;}
-  .tag-group:last-child{margin-bottom:0;}
-  .tag-label{font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--sub);text-transform:uppercase;letter-spacing:.05em;margin-bottom:9px;}
-  .tags{display:flex;flex-wrap:wrap;gap:9px;}
-  .tag{background:var(--accent-soft);border:1px solid var(--line);color:var(--accent);font-size:.85rem;padding:6px 14px;border-radius:20px;}
+    /* projects / work / certifications: simple list rows */
+    .row-list{display:flex;flex-direction:column;}
+    .row-item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);}
+    .row-item:first-child{padding-top:0;}
+    .row-item:last-child{border-bottom:none;padding-bottom:0;}
+    .row-main{font-weight:600;font-size:1.05rem;}
+    .row-sub{color:var(--accent);font-size:.92rem;font-weight:500;margin-top:2px;}
+    .row-desc{color:#555;font-size:.92rem;margin-top:4px;max-width:540px;}
+    .row-side{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--sub);white-space:nowrap;}
 
-  /* projects / work / certifications: simple list rows */
-  .row-list{display:flex;flex-direction:column;}
-  .row-item{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);}
-  .row-item:first-child{padding-top:0;}
-  .row-item:last-child{border-bottom:none;padding-bottom:0;}
-  .row-main{font-weight:600;font-size:1.05rem;}
-  .row-sub{color:var(--accent);font-size:.92rem;font-weight:500;margin-top:2px;}
-  .row-desc{color:#555;font-size:.92rem;margin-top:4px;max-width:540px;}
-  .row-side{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:var(--sub);white-space:nowrap;}
+    /* publications */
+    .pub-list{display:flex;flex-direction:column;gap:34px;}
+    .pub-item{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start;}
+    .pub-thumbs{display:flex;flex-direction:column;gap:8px;}
+    .pub-thumb-label{font-size:.85rem;font-weight:600;text-align:center;margin-bottom:2px;}
+    .pub-thumb-box{border:1px solid var(--ink);border-radius:4px;height:110px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--paper);}
+    .pub-thumb-box img{width:100%;height:100%;object-fit:cover;}
+    .pub-thumb-box svg{width:44px;height:44px;color:var(--sub);}
+    .pub-title{font-size:1.3rem;font-weight:600;line-height:1.4;margin-bottom:8px;}
+    .pub-authors{font-size:1rem;color:#333;margin-bottom:6px;}
+    .pub-authors b{font-weight:700;}
+    .pub-note{font-size:.9rem;color:var(--sub);font-style:italic;margin-bottom:8px;}
+    .pub-venue{font-size:1rem;color:#333;margin-bottom:14px;}
+    .pub-venue b{font-style:italic;}
+    .pub-tag{color:#b03030;font-weight:700;}
+    .pub-links{display:flex;gap:10px;}
+    .pub-links a, .pub-links span{border:1px solid var(--line);border-radius:6px;padding:6px 16px;font-size:.9rem;color:var(--sub);}
+    .pub-empty{color:var(--sub);font-size:1rem;padding:20px;background:var(--paper);border:1px dashed var(--line);border-radius:8px;}
 
-  /* publications */
-  .pub-list{display:flex;flex-direction:column;gap:34px;}
-  .pub-item{display:grid;grid-template-columns:190px 1fr;gap:26px;align-items:start;}
-  .pub-thumbs{display:flex;flex-direction:column;gap:8px;}
-  .pub-thumb-label{font-size:.85rem;font-weight:600;text-align:center;margin-bottom:2px;}
-  .pub-thumb-box{border:1px solid var(--ink);border-radius:4px;height:110px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--paper);}
-  .pub-thumb-box img{width:100%;height:100%;object-fit:cover;}
-  .pub-thumb-box svg{width:44px;height:44px;color:var(--sub);}
-  .pub-title{font-size:1.3rem;font-weight:600;line-height:1.4;margin-bottom:8px;}
-  .pub-authors{font-size:1rem;color:#333;margin-bottom:6px;}
-  .pub-authors b{font-weight:700;}
-  .pub-note{font-size:.9rem;color:var(--sub);font-style:italic;margin-bottom:8px;}
-  .pub-venue{font-size:1rem;color:#333;margin-bottom:14px;}
-  .pub-venue b{font-style:italic;}
-  .pub-tag{color:#b03030;font-weight:700;}
-  .pub-links{display:flex;gap:10px;}
-  .pub-links a, .pub-links span{border:1px solid var(--line);border-radius:6px;padding:6px 16px;font-size:.9rem;color:var(--sub);}
-  .pub-empty{color:var(--sub);font-size:1rem;padding:20px;background:var(--paper);border:1px dashed var(--line);border-radius:8px;}
-  @media(max-width:640px){.pub-item{grid-template-columns:1fr;}}
-
-  footer{padding:28px 0;text-align:center;color:var(--sub);font-size:.85rem;border-top:1px solid var(--line);}
-
-  @media(max-width:640px){
-    .about-row{grid-template-columns:1fr;text-align:center;}
-    .cv-line{justify-content:center;}
-    h1.headline{font-size:1.9rem;}
-    .upd-pc{display:none;}
-    .upd-m{display:block;margin-bottom:14px;}
-    .row-item{flex-direction:column;}
-  }
-</style>
+    @media(max-width:640px){.pub-item{grid-template-columns:1fr;}}
+    footer{padding:28px 0;text-align:center;color:var(--sub);font-size:.85rem;border-top:1px solid var(--line);}
+    @media(max-width:640px){
+      .about-row{grid-template-columns:1fr;text-align:center;}
+      .cv-line{justify-content:center;}
+      h1.headline{font-size:1.9rem;}
+      .upd-pc{display:none;}
+      .upd-m{display:block;margin-bottom:14px;}
+      .row-item{flex-direction:column;}
+    }
+  </style>
 </head>
 <body>
-
-<div class="wrap">
-  <header>
-    <p class="upd upd-m">Last updated: 14 December 2026</p>
-    <div class="about-row">
-      <div class="avatar-col">
-        <img src="turzoo.png" alt="Md. Redone Prodhan Turzo" class="avatar"/>
-        <div class="name">Md. Redone Prodhan Turzo</div>
-        <div class="role">Bachelor of science in software engineering.</div>
-        <div class="social">
-          <a href="https://linkedin.com/in/redoneturzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="#fff" xmlns="http://www.w3.org/2000/svg">
-              <path
-                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM3.555 9h3.564v11.452H3.555V9zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-            </svg>
-          </a>
-          <a href="https://github.com/redoneturzo" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" fill="none" stroke="#fff" stroke-width="2"/></svg>
-          </a>
-          <a href="mailto:redoneturzo.swe@gmail.com" aria-label="Email">
-            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="#fff" stroke-width="2"/><polyline points="22,6 12,13 2,6" fill="none" stroke="#fff" stroke-width="2"/></svg>
-          </a>
-          <a href="https://wa.me/redone_turzo.swe" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z" fill="#fff"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.1 8.1 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z" fill="#fff"/></svg>
-          </a>
-        </div>
-        <div class="cv-line">
-          Explore my CV here:
-          <a class="cv-btn" href="certificates/Explore-My-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open CV PDF">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <div>
-        <p class="upd upd-pc" style="margin-top:10px;">Last updated: 14 December 2026</p>
-        <h1 class="headline" style="margin-top:0;">About me</h1>
-        <div class="about-text">
-          <p>I'm <b>Md. Redone Prodhan Turzo</b>, an undergraduate student in Software Engineering at the Green University of Bangladesh, driven by a passion for creating practical, reliable, and secure software. My academic journey has given me a solid foundation in computer science principles, allowing me to approach complex problems with clean, structured solutions.</p>
-          <p>Beyond general software development, I have a strong interest in network engineering and cybersecurity. I believe that great applications must be resilient by design, so I focus on understanding how systems communicate and how to protect them from vulnerabilities from the ground up.</p>
-          <p>Currently, I am continuously expanding my technical skill set through hands-on projects and active learning.</p>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <section id="timeline">
-    <h2>Timeline — Education</h2>
-    <div class="tl">
-      <div class="tl-item">
-        <div class="tl-date">2026 — Present</div>
-        <div class="tl-title">BSc in Software Engineering</div>
-        <div class="tl-sub">Green University of Bangladesh</div>
-        <div class="tl-desc">Coursework in software design, data structures & algorithms, database management, operating systems, software testing and project management, with a focus on full-stack development.</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">2023 — 2025</div>
-        <div class="tl-title">Higher Secondary Certificate (HSC)</div>
-        <div class="tl-desc">Science group — Physics, Chemistry, Biology, Higher Mathematics, ICT and English.</div>
-        <div class="tl-sub">Result 4.17</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-date">Up to 2023</div>
-        <div class="tl-title">Secondary School Certificate (SSC)</div>
-        <div class="tl-desc">Science group — Physics, Chemistry, Biology, Higher Mathematics, ICT and English.</div>
-        <div class="tl-sub">Result 5.00</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="work-experience">
-    <h2>Professional Experience</h2>
-    <div class="row-list">
-      <div class="row-item">
-        <div>
-          <div class="row-main">Founder & Lead Developer | Openbook</div>
-          <div class="row-sub">Openbook Project</div>
-          <div class="row-desc">
-            <p><strong>Product Development:</strong> Architecting an AI-native educational platform tailored to the NCTB curriculum, taking the product from initial concept to an advanced, production-ready application.</p>
-            <p><strong>Skill Application &amp; Growth:</strong> Built this real-world solution to bridge academic theory with hands-on software engineering, gaining full-stack development experience alongside my degree.</p>
-            <p><strong>Communication &amp; Leadership:</strong> Delivering tutorial classes and presenting the platform’s technical architecture as a core academic project, sharpening both public speaking and technical communication skills.</p>
+  <div class="wrap">
+    <header>
+      <p class="upd upd-m">Last updated: 22 December 2026</p>
+      <div class="about-row">
+        <div class="avatar-col">
+          <img src="turzoo.png" alt="Md. Redone Prodhan Turzo" class="avatar"/>
+          <div class="name">Md. Redone Prodhan Turzo</div>
+          <div class="role">Bachelor of science in software engineering.</div>
+          <div class="social">
+            <a href="https://linkedin.com/in/redoneturzo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM3.555 9h3.564v11.452H3.555V9zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="https://github.com/redoneturzo" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" fill="none" stroke="#fff" stroke-width="2"/></svg>
+            </a>
+            <a href="mailto:redoneturzo.swe@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" fill="none" stroke="#fff" stroke-width="2"/><polyline points="22,6 12,13 2,6" fill="none" stroke="#fff" stroke-width="2"/></svg>
+            </a>
+            <a href="https://wa.me/redone_turzo.swe" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4z" fill="#fff"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.1 8.1 0 0 1-4.2-1.1l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z" fill="#fff"/></svg>
+            </a>
+          </div>
+          <div class="cv-line">
+            Explore my CV here:
+            <a class="cv-btn" href="certificates/Explore-My-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open CV PDF">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+            </a>
           </div>
         </div>
-        <div class="row-side">Present</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <div class="tag-group">
-      <div class="tag-label">Programming Languages</div>
-      <div class="tags"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Python</span></div>
-    </div>
-    <div class="tag-group">
-      <div class="tag-label">Tools &amp; Platforms</div>
-      <div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Codeblocks</span></div>
-    </div>
-    <div class="tag-group">
-      <div class="tag-label">Interpersonal</div>
-      <div class="tags"><span class="tag">Active Listening</span><span class="tag">Communication</span><span class="tag">Positivity</span></div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="row-list">
-      <div class="row-item">
         <div>
-          <div class="row-main">Edtech web application</div>
-          <div class="row-desc">Openbook (www.readingghor.com) is "A NCTB curriculum based EdTech web application." This platform is for secondary and higher secondary students. Here they get academic support 24/7.</div>
+          <p class="upd upd-pc" style="margin-top:10px;">Last updated: 22 December 2026</p>
+          <h1 class="headline" style="margin-top:0;">About me</h1>
+          <div class="about-text">
+            <p>I'm <b>Md. Redone Prodhan Turzo</b>, an undergraduate student in Software Engineering at the Green University of Bangladesh, driven by a passion for creating practical, reliable, and secure software. My academic journey has given me a solid foundation in computer science principles, allowing me to approach complex problems with clean, structured solutions.</p>
+            <p>Beyond general software development, I have a strong interest in network engineering and cybersecurity. I believe that great applications must be resilient by design, so I focus on understanding how systems communicate and how to protect them from vulnerabilities from the ground up.</p>
+            <p>Currently, I am continuously expanding my technical skill set through hands-on projects and active learning.</p>
+          </div>
         </div>
-        <a class="row-side" href="https://readingghor.com/" target="_blank" rel="noopener">visit →</a>
       </div>
-      <div class="row-item">
-        <div>
-          <div class="row-main">Openbook Student Kit</div>
-          <div class="row-desc">All the essential tools for studies and university admission eligibility checker in one place! Built as a part of Openbook, it gives instant and easy results without any hassle.</div>
+    </header>
+
+    <section id="timeline">
+      <h2>Timeline — Education</h2>
+      <div class="tl">
+        <div class="tl-item">
+          <div class="tl-date">2026 — Present</div>
+          <div class="tl-title">BSc in Software Engineering</div>
+          <div class="tl-sub">Green University of Bangladesh</div>
+          <div class="tl-desc">Coursework in software design, data structures & algorithms, database management, operating systems, software testing and project management, with a focus on full-stack development.</div>
         </div>
-        <a class="row-side" href="https://www.readingghor.com/?view=tools" target="_blank" rel="noopener">visit →</a>
+        <div class="tl-item">
+          <div class="tl-date">2023 — 2025</div>
+          <div class="tl-title">Higher Secondary Certificate (HSC)</div>
+          <div class="tl-desc">Science group — Physics, Chemistry, Biology, Higher Mathematics, ICT and English.</div>
+          <div class="tl-sub">Result 4.17</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">Up to 2023</div>
+          <div class="tl-title">Secondary School Certificate (SSC)</div>
+          <div class="tl-desc">Science group — Physics, Chemistry, Biology, Higher Mathematics, ICT and English.</div>
+          <div class="tl-sub">Result 5.00</div>
+        </div>
       </div>
+    </section>
+
+    <section id="work-experience">
+      <h2>Professional Experience</h2>
+      <div class="row-list">
         <div class="row-item">
-         <div>
-          <div class="row-main">EduHour</div>
-          <div class="row-desc">An online place for uniersityy students and task manager with Google and email login, task sync across devices and installable app support. Built with HTML, CSS, JavaScript.</div>
+          <div>
+            <div class="row-main">Founder & Lead Developer | Openbook</div>
+            <div class="row-sub">Openbook Project</div>
+            <div class="row-desc">
+              <p><strong>Product Development:</strong> Architecting an AI-native educational platform tailored to the NCTB curriculum, taking the product from initial concept to an advanced, production-ready application.</p>
+              <p><strong>Skill Application &amp; Growth:</strong> Built this real-world solution to bridge academic theory with hands-on software engineering, gaining full-stack development experience alongside my degree.</p>
+              <p><strong>Communication &amp; Leadership:</strong> Delivering tutorial classes and presenting the platform’s technical architecture as a core academic project, sharpening both public speaking and technical communication skills.</p>
+            </div>
+          </div>
+          <div class="row-side">Present</div>
         </div>
-        <a class="row-side" href="https://eduhour.vercel.app" target="_blank" rel="noopener">visit →</a>
       </div>
-      <div class="row-item">
-        <div>
-          <div class="row-main">Project on C Language</div>
-          <div class="row-desc">Applied fundamental programming concepts — variables, loops, functions, arrays and file handling.</div>
-        </div>
-        <a class="row-side" href="https://github.com/redoneturzo/Project-on-C" target="_blank" rel="noopener">GitHub →</a>
-      </div>
-      <div class="row-item">
-        <div>
-          <div class="row-main">Project on Data Structure</div>
-          <div class="row-desc">Implemented arrays, linked lists, stacks and queues to organize and process data efficiently.</div>
-        </div>
-        <a class="row-side" href="https://github.com/redoneturzo/Project-on-Data-Structure" target="_blank" rel="noopener">GitHub →</a>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="certifications">
-    <h2>Certifications</h2>
-    <div class="row-list">
-      <div class="row-item">
-        <div>
-          <div class="row-main">Programming Fundamentals</div>
-          <div class="row-sub">Grameenphone Academy • Dec 2026</div>
-          <div class="row-desc">Completed foundational coursework covering core programming concepts, logic building, control structures, and problem-solving.</div>
-        </div>
-        <a class="row-side" href="certificates/certificate-programming-fundamental.pdf" target="_blank" rel="noopener">PDF →</a>
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="tag-group">
+        <div class="tag-label">Programming Languages</div>
+        <div class="tags"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Python</span></div>
       </div>
-      <div class="row-item">
-        <div>
-          <div class="row-main">AI Workflows &amp; Agents</div>
-          <div class="row-sub">Grameenphone Academy • Nov 2026</div>
-          <div class="row-desc">Earned Certificate of Excellence for designing structured AI workflows and autonomous agent systems.</div>
-        </div>
-        <a class="row-side" href="certificates/certificate-ai-workflows-agents.pdf" target="_blank" rel="noopener">PDF →</a>
+      <div class="tag-group">
+        <div class="tag-label">Tools &amp; Platforms</div>
+        <div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Codeblocks</span></div>
       </div>
-    </div>
-  </section>
+      <div class="tag-group">
+        <div class="tag-label">Interpersonal</div>
+        <div class="tags"><span class="tag">Active Listening</span><span class="tag">Communication</span><span class="tag">Positivity</span></div>
+      </div>
+    </section>
 
-  <section id="publications">
-    <h2>Publications</h2>
-    <div class="tabs">
-      <button class="tab-btn active" data-filter="selected" onclick="filterPubs(this)">Selected</button>
-      <button class="tab-btn" data-filter="all" onclick="filterPubs(this)">All</button>
-    </div>
-    <div class="pub-list" id="pubList">
-      <div class="pub-empty">No publications yet — this section will be updated once a paper is out. Check back soon.</div>
-    </div>
-  </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="row-list">
+        <div class="row-item">
+          <div>
+            <div class="row-main">Edtech web application</div>
+            <div class="row-desc">Openbook (www.readingghor.com) is "A NCTB curriculum based EdTech web application." This platform is for secondary and higher secondary students. Here they get academic support 24/7.</div>
+          </div>
+          <a class="row-side" href="https://readingghor.com/" target="_blank" rel="noopener">visit →</a>
+        </div>
+        <div class="row-item">
+          <div>
+            <div class="row-main">Openbook Student Kit</div>
+            <div class="row-desc">All the essential tools for studies and university admission eligibility checker in one place! Built as a part of Openbook, it gives instant and easy results without any hassle.</div>
+          </div>
+          <a class="row-side" href="https://www.readingghor.com/?view=tools" target="_blank" rel="noopener">visit →</a>
+        </div>
+        <div class="row-item">
+          <div>
+            <div class="row-main">Eduweek</div>
+            <div class="row-desc">An online task manager with Google and email login, task sync across devices and installable app support. Built with HTML, CSS, JavaScript.</div>
+          </div>
+          <a class="row-side" href="https://eduweek.vercel.app" target="_blank" rel="noopener">visit →</a>
+        </div>
+        <div class="row-item">
+          <div>
+            <div class="row-main">Project on C Language</div>
+            <div class="row-desc">Applied fundamental programming concepts — variables, loops, functions, arrays and file handling.</div>
+          </div>
+          <a class="row-side" href="https://github.com/redoneturzo/Project-on-C" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+        <div class="row-item">
+          <div>
+            <div class="row-main">Project on Data Structure</div>
+            <div class="row-desc">Implemented arrays, linked lists, stacks and queues to organize and process data efficiently.</div>
+          </div>
+          <a class="row-side" href="https://github.com/redoneturzo/Project-on-Data-Structure" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+        <div class="row-item">
+          <div>
+            <div class="row-main">Project on Algorithms</div>
+            <div class="row-desc">Implemented core sorting, searching, greedy, and dynamic programming algorithms in C++ to solve complex computational problems efficiently.</div>
+          </div>
+          <a class="row-side" href="https://github.com/redoneturzo/Project-on-Algorithms" target="_blank" rel="noopener">GitHub →</a>
+        </div>
+      </div>
+    </section>
 
-  <footer>© 2026 Md. Redone Prodhan Turzo — Green University of Bangladesh</footer>
-</div>
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="row-list">
+        <div class="row-item">
+          <div>
+            <div class="row-main">Programming Fundamentals</div>
+            <div class="row-sub">Grameenphone Academy • Dec 2026</div>
+            <div class="row-desc">Completed foundational coursework covering core programming concepts, logic building, control structures, and problem-solving.</div>
+          </div>
+          <a class="row-side" href="certificates/certificate-programming-fundamental.pdf" target="_blank" rel="noopener">PDF →</a>
+        </div>
+        <div class="row-item">
+          <div>
+            <div class="row-main">AI Workflows &amp; Agents</div>
+            <div class="row-sub">Grameenphone Academy • Nov 2026</div>
+            <div class="row-desc">Earned Certificate of Excellence for designing structured AI workflows and autonomous agent systems.</div>
+          </div>
+          <a class="row-side" href="certificates/certificate-ai-workflows-agents.pdf" target="_blank" rel="noopener">PDF →</a>
+        </div>
+      </div>
+    </section>
 
-<script>
-  function filterPubs(btn){
-    document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active');
-    const f = btn.dataset.filter;
-    document.querySelectorAll('.pub-item').forEach(item=>{
-      item.style.display = (f==='all' || item.dataset.cat===f) ? 'grid' : 'none';
-    });
-  }
-</script>
+    <section id="publications">
+      <h2>Publications</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-filter="selected" onclick="filterPubs(this)">Selected</button>
+        <button class="tab-btn" data-filter="all" onclick="filterPubs(this)">All</button>
+      </div>
+      <div class="pub-list" id="pubList">
+        <div class="pub-empty">No publications yet — this section will be updated once a paper is out. Check back soon.</div>
+      </div>
+    </section>
+
+    <footer>© 2026 Md. Redone Prodhan Turzo — Green University of Bangladesh</footer>
+  </div>
+
+  <script>
+    function filterPubs(btn){
+      document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.pub-item').forEach(item=>{
+        item.style.display = (f==='all' || item.dataset.cat===f) ? 'grid' : 'none';
+      });
+    }
+  </script>
 </body>
 </html>
